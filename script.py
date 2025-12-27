@@ -28,7 +28,7 @@ ANTHROPIC_API_KEY = config('ANTHROPIC_API_KEY')
 os.environ['ANTHROPIC_API_KEY'] = ANTHROPIC_API_KEY
 
 # Number of concurrent sessions to run
-NUM_CONCURRENT = 10
+NUM_CONCURRENT = 6
 
 
 @dataclass
